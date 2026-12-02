@@ -1,0 +1,960 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>郭钟爱宝挑战外国男人_极限挑战纪实视频_原创创作者社区</title>
+<meta name="description" content="郭钟爱宝挑战外国男人是极限挑战视频品牌官方网站，专注原创高清挑战纪实内容，汇聚专业创作者与真实挑战故事，打造值得信赖的挑战内容生态。">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1f3d'/%3E%3Cpath d='M20 24h24v6H20zM20 34h16v6H20z' fill='%23ff5a3c'/%3E%3Ccircle cx='46' cy='42' r='8' fill='%23ffd166'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#0f1f3d;
+  --ink-2:#1c3059;
+  --paper:#f5f7fb;
+  --paper-2:#ffffff;
+  --line:#dfe5f1;
+  --accent:#ff5a3c;
+  --accent-soft:#ffe6e0;
+  --gold:#ffb703;
+  --teal:#0f9b8e;
+  --muted:#5d6b85;
+  --shadow:0 10px 30px rgba(15,31,61,.08);
+  --radius:16px;
+  --maxw:1200px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:132px}
+body{
+  margin:0;font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);background:var(--paper);line-height:1.7;-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:none;background:none;color:inherit}
+h1,h2,h3,h4{margin:0;line-height:1.3}
+p{margin:0 0 1em}
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 22px}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+
+/* ---------- sticky header stack ---------- */
+.stick-stack{position:sticky;top:0;z-index:80;background:var(--paper-2);box-shadow:0 2px 0 rgba(15,31,61,.04),0 8px 24px rgba(15,31,61,.06)}
+.announce{background:linear-gradient(90deg,var(--ink) 0%,var(--ink-2) 60%,#263f6e 100%);color:#fff;font-size:13.5px}
+.announce .wrap{display:flex;align-items:center;gap:14px;min-height:40px;padding-top:6px;padding-bottom:6px;overflow:hidden}
+.announce .tag{flex:0 0 auto;background:var(--accent);color:#fff;font-weight:700;padding:2px 9px;border-radius:6px;font-size:12px;letter-spacing:.5px}
+.announce .tick{position:relative;flex:1;min-width:0;height:22px;overflow:hidden}
+.announce .tick ul{list-style:none;margin:0;padding:0;position:absolute;inset:0;animation:tick 18s infinite}
+.announce .tick li{height:22px;line-height:22px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.announce .tick li b{color:var(--gold);font-weight:600}
+@keyframes tick{0%,22%{transform:translateY(0)}25%,47%{transform:translateY(-22px)}50%,72%{transform:translateY(-44px)}75%,97%{transform:translateY(-66px)}100%{transform:translateY(-88px)}}
+.announce a.more{flex:0 0 auto;color:var(--gold);font-size:12.5px;border-bottom:1px dashed rgba(255,183,3,.6)}
+
+.site-head{background:var(--paper-2)}
+.head-inner{display:flex;align-items:center;gap:18px;min-height:72px}
+.brand{display:flex;align-items:center;gap:11px;flex:0 0 auto}
+.brand .mark{width:42px;height:42px;border-radius:12px;background:var(--ink);display:grid;place-items:center;color:#fff;font-weight:800;font-size:17px;letter-spacing:.5px;box-shadow:inset 0 0 0 2px rgba(255,90,60,.5)}
+.brand .txt strong{display:block;font-size:19px;letter-spacing:.5px}
+.brand .txt span{display:block;font-size:11.5px;color:var(--muted);letter-spacing:2px}
+.nav{display:flex;align-items:center;gap:4px;margin-left:8px;flex-wrap:wrap}
+.nav a{padding:9px 12px;border-radius:9px;font-size:15px;font-weight:500;color:var(--ink-2);transition:.18s}
+.nav a:hover,.nav a:focus-visible{background:var(--accent-soft);color:#c63a20;outline:none}
+.head-tools{margin-left:auto;display:flex;align-items:center;gap:10px}
+.search{position:relative;display:flex;align-items:center;background:#eef2f9;border:1px solid var(--line);border-radius:11px;padding:0 10px;height:40px;width:238px;transition:.2s}
+.search:focus-within{border-color:var(--accent);background:#fff;box-shadow:0 0 0 3px rgba(255,90,60,.13)}
+.search svg{flex:0 0 auto;opacity:.6}
+.search input{border:none;background:none;outline:none;font-size:14px;padding:0 8px;width:100%;color:var(--ink)}
+.search input::placeholder{color:#93a0b8}
+.search-tip{position:absolute;top:46px;left:0;right:0;background:#fff;border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:8px;display:none;z-index:90;font-size:13.5px}
+.search-tip.show{display:block}
+.search-tip .hit{padding:7px 9px;border-radius:8px;display:flex;justify-content:space-between;gap:10px;color:var(--ink-2)}
+.search-tip .hit:hover{background:var(--accent-soft)}
+.search-tip .empty{color:var(--muted);padding:7px 9px}
+.btn{display:inline-flex;align-items:center;gap:7px;padding:10px 18px;border-radius:11px;font-weight:600;font-size:14.5px;transition:.2s;white-space:nowrap}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 16px rgba(255,90,60,.3)}
+.btn-primary:hover{transform:translateY(-1px);box-shadow:0 10px 22px rgba(255,90,60,.36)}
+.btn-ghost{border:1.5px solid var(--line);color:var(--ink);background:#fff}
+.btn-ghost:hover{border-color:var(--ink);transform:translateY(-1px)}
+.btn-dark{background:var(--ink);color:#fff}
+.btn-dark:hover{background:var(--ink-2)}
+.nav-toggle{display:none;width:42px;height:42px;border-radius:10px;border:1.5px solid var(--line);align-items:center;justify-content:center}
+.nav-toggle span{display:block;width:18px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{content:"";position:absolute;left:0;width:18px;height:2px;background:var(--ink);transition:.2s}
+.nav-toggle span::before{top:-6px}.nav-toggle span::after{top:6px}
+
+/* ---------- hero ---------- */
+.hero{padding:46px 0 30px;position:relative;overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:44px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--accent-soft);color:#c63a20;font-size:12.5px;font-weight:700;letter-spacing:1px;padding:6px 13px;border-radius:99px;margin-bottom:18px}
+.eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--accent);display:block;animation:pulse 1.8s infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:1}50%{transform:scale(1.5);opacity:.5}}
+.hero h1{font-size:clamp(30px,4.4vw,54px);letter-spacing:-.5px;line-height:1.16;margin-bottom:16px}
+.hero h1 em{font-style:normal;color:var(--accent);position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;background:rgba(255,183,3,.45);z-index:-1;border-radius:3px}
+.hero .lead{font-size:16.5px;color:var(--ink-2);max-width:44ch}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:22px 0 26px}
+.hero-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-top:1px solid var(--line);padding-top:20px}
+.hero-stats .st b{display:block;font-size:clamp(22px,2.6vw,30px);letter-spacing:-.5px;color:var(--ink)}
+.hero-stats .st b small{font-size:14px;color:var(--accent);font-weight:700;margin-left:2px}
+.hero-stats .st span{font-size:12.5px;color:var(--muted)}
+.hero-visual{position:relative}
+.hero-visual .frame{border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(15,31,61,.22);aspect-ratio:4/3.4;background:var(--ink)}
+.hero-visual .frame img{width:100%;height:100%;object-fit:cover}
+.hero-visual .badge{position:absolute;left:-14px;bottom:26px;background:#fff;border-radius:14px;padding:11px 16px;box-shadow:var(--shadow);display:flex;align-items:center;gap:10px}
+.hero-visual .badge b{font-size:20px;color:var(--accent)}
+.hero-visual .badge span{font-size:12px;color:var(--muted);line-height:1.35}
+.hero-visual .badge .dot{width:34px;height:34px;border-radius:10px;background:var(--ink);display:grid;place-items:center;color:#fff;font-size:15px}
+
+/* ---------- section base ---------- */
+section{padding:46px 0}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;margin-bottom:26px;flex-wrap:wrap}
+.sec-head .kicker{font-size:12.5px;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;display:block;margin-bottom:8px}
+.sec-head h2{font-size:clamp(23px,3vw,32px);letter-spacing:-.3px}
+.sec-head p{color:var(--muted);font-size:14.5px;max-width:56ch;margin:8px 0 0}
+.sec-head .link-more{font-size:14px;font-weight:600;color:var(--ink);border-bottom:2px solid var(--accent);padding-bottom:2px;flex:0 0 auto}
+
+/* ---------- challenge videos (list layout) ---------- */
+.vids{display:flex;flex-direction:column;gap:16px}
+.vid{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:18px;align-items:start;transition:.22s}
+.vid:hover{border-color:#c9d3e8;box-shadow:var(--shadow);transform:translateY(-2px)}
+.vid.feature{background:linear-gradient(135deg,#fff 0%,#fff6f3 100%);border-color:#ffd0c6;padding:0;overflow:hidden;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr)}
+.vid.feature .feat-text{padding:26px 26px 24px}
+.vid.feature .feat-img{aspect-ratio:16/11;height:100%}
+.vid.feature .feat-img img{width:100%;height:100%;object-fit:cover}
+.vid h3{font-size:18.5px;margin-bottom:8px;letter-spacing:-.2px}
+.vid.feature h3{font-size:22px}
+.vid .sum{font-size:14.2px;color:var(--ink-2);margin-bottom:12px}
+.vid .meta{display:flex;flex-wrap:wrap;gap:7px 12px;font-size:12.5px;color:var(--muted);align-items:center}
+.vid .meta .who{color:var(--ink);font-weight:600}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:11px}
+.tag{font-size:11.5px;padding:3px 9px;border-radius:99px;background:#eef2f9;color:var(--ink-2);font-weight:500}
+.tag.hot{background:var(--accent-soft);color:#c63a20}
+.vid-actions{display:flex;flex-direction:column;gap:8px;align-items:flex-end;min-width:118px}
+.act{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;color:var(--muted);border:1px solid var(--line);border-radius:9px;padding:5px 10px;background:#fff;transition:.18s}
+.act:hover{border-color:var(--ink);color:var(--ink)}
+.act.on-like{color:#c63a20;border-color:#ffc3b6;background:#fff2ee}
+.act.on-fav{color:#b07c00;border-color:#ffe1a3;background:#fff9e8}
+.act b{font-weight:700}
+.play-chip{position:absolute;left:14px;bottom:14px;background:rgba(15,31,61,.82);color:#fff;font-size:12px;padding:6px 11px;border-radius:8px;display:flex;gap:6px;align-items:center;backdrop-filter:blur(4px)}
+
+/* ---------- topics / specials ---------- */
+.specials{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px}
+.sp{border-radius:var(--radius);border:1px solid var(--line);background:#fff;overflow:hidden;transition:.22s}
+.sp:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.sp-main{display:flex;flex-direction:column}
+.sp-main .cover{aspect-ratio:16/9;position:relative;overflow:hidden}
+.sp-main .cover img{width:100%;height:100%;object-fit:cover}
+.sp-main .body{padding:20px 22px 22px}
+.sp-main h3{font-size:21px;margin-bottom:8px}
+.sp-status{display:inline-flex;align-items:center;gap:6px;font-size:11.5px;font-weight:700;padding:3px 9px;border-radius:99px;background:#e4f6f3;color:#0a7d72;margin-bottom:10px}
+.sp-status.live::before{content:"";width:6px;height:6px;border-radius:50%;background:#0f9b8e;display:block;animation:pulse 1.6s infinite}
+.sp-list{display:flex;flex-direction:column;gap:20px}
+.sp-item{padding:18px 20px;border-radius:var(--radius);border:1px solid var(--line);background:#fff;transition:.2s}
+.sp-item:hover{box-shadow:var(--shadow);border-color:#c9d3e8}
+.sp-item h3{font-size:16px;margin-bottom:5px}
+.sp-item p{font-size:13.2px;color:var(--muted);margin-bottom:9px}
+.sp-item ul{list-style:none;margin:0;padding:0;font-size:13.2px;color:var(--ink-2);display:flex;flex-direction:column;gap:5px}
+.sp-item ul li{padding-left:15px;position:relative}
+.sp-item ul li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:5px;border-radius:50%;background:var(--accent)}
+
+/* ---------- creators (dual columns) ---------- */
+.creators{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.creator{display:flex;gap:15px;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px;transition:.22s}
+.creator:hover{box-shadow:var(--shadow);border-color:#c9d3e8;transform:translateY(-2px)}
+.ava{flex:0 0 58px;width:58px;height:58px;border-radius:16px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:20px;letter-spacing:.5px}
+.creator .info{min-width:0}
+.creator h3{font-size:16.5px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.creator h3 .role{font-size:11px;font-weight:600;background:#eef2f9;color:var(--ink-2);padding:2px 8px;border-radius:99px}
+.creator .nums{font-size:12px;color:var(--muted);margin:4px 0 8px}
+.creator .bio{font-size:13px;color:var(--ink-2);line-height:1.65}
+.creator .more{margin-top:9px;font-size:12.5px;font-weight:600;color:var(--accent);display:inline-block}
+
+/* ---------- index / analysis blocks ---------- */
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px 28px}
+.panel h3{font-size:18px;margin:22px 0 8px}
+.panel h3:first-child{margin-top:0}
+.panel p{font-size:14.6px;color:var(--ink-2)}
+.two-col{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px;align-items:start}
+.stat-strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.stat-strip .ss{background:var(--paper);border-radius:12px;padding:14px 16px;border:1px solid var(--line)}
+.stat-strip .ss b{display:block;font-size:20px;letter-spacing:-.3px}
+.stat-strip .ss span{font-size:12px;color:var(--muted)}
+
+/* ---------- reviews ---------- */
+.reviews{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.rev{background:#fff;border:1px solid var(--line);border-radius:14px;padding:16px 18px;position:relative}
+.rev .quote{font-size:14.2px;color:var(--ink-2);margin-bottom:11px}
+.rev .rq{position:absolute;right:16px;top:8px;font-size:34px;color:var(--accent-soft);font-family:Georgia,serif;line-height:1}
+.rev .who{display:flex;align-items:center;gap:9px;font-size:12.5px;color:var(--muted)}
+.rev .who .mini{width:28px;height:28px;border-radius:9px;display:grid;place-items:center;color:#fff;font-size:12px;font-weight:700}
+.score-summary{display:flex;align-items:center;gap:18px;background:linear-gradient(135deg,#fff5f1,#fff);border:1px solid #ffd8cd;border-radius:var(--radius);padding:18px 22px;margin-bottom:18px;flex-wrap:wrap}
+.score-summary .big{font-size:42px;font-weight:800;letter-spacing:-1px;color:var(--accent);line-height:1}
+.score-summary .bars{flex:1;min-width:200px}
+.bar{display:flex;align-items:center;gap:9px;font-size:12px;color:var(--muted);margin:4px 0}
+.bar i{flex:1;height:7px;border-radius:99px;background:#f0e6e2;overflow:hidden;display:block}
+.bar i em{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--accent),var(--gold))}
+
+/* ---------- timeline / updates ---------- */
+.timeline{position:relative;padding-left:26px;display:flex;flex-direction:column;gap:20px}
+.timeline::before{content:"";position:absolute;left:6px;top:6px;bottom:6px;width:2px;background:repeating-linear-gradient(180deg,var(--line) 0 6px,transparent 6px 12px)}
+.tl{position:relative;background:#fff;border:1px solid var(--line);border-radius:13px;padding:15px 18px}
+.tl::before{content:"";position:absolute;left:-26px;top:20px;width:14px;height:14px;border-radius:50%;background:#fff;border:3px solid var(--accent)}
+.tl time{font-size:12px;color:var(--muted);font-weight:600}
+.tl h3{font-size:15.5px;margin:4px 0 5px}
+.tl p{font-size:13.4px;color:var(--ink-2);margin:0}
+
+/* ---------- FAQ ---------- */
+.faq{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;transition:.2s}
+.faq details[open]{border-color:#ffc7bb;box-shadow:0 6px 18px rgba(255,90,60,.1)}
+.faq summary{font-size:14.5px;font-weight:600;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:19px;color:var(--accent);font-weight:400;transition:.2s}
+.faq details[open] summary::after{content:"−"}
+.faq details p{font-size:13.4px;color:var(--ink-2);margin:9px 0 0}
+
+/* ---------- partners ---------- */
+.partners{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.partner{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px 16px;display:flex;flex-direction:column;gap:8px;align-items:flex-start;transition:.2s}
+.partner:hover{box-shadow:var(--shadow);transform:translateY(-2px)}
+.partner .dot{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;color:#fff;font-weight:800;font-size:14px}
+.partner b{font-size:14px}
+.partner span{font-size:12px;color:var(--muted)}
+
+/* ---------- CTA / submit ---------- */
+.cta{background:linear-gradient(120deg,var(--ink) 0%,var(--ink-2) 55%,#2f4d86 100%);color:#fff;border-radius:22px;padding:38px 36px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:24px;align-items:center;position:relative;overflow:hidden}
+.cta::after{content:"";position:absolute;right:-60px;top:-60px;width:240px;height:240px;border-radius:50%;background:radial-gradient(circle,rgba(255,90,60,.5),transparent 70%)}
+.cta h2{font-size:clamp(22px,2.8vw,30px);margin-bottom:9px}
+.cta p{color:#c9d5ea;font-size:14.5px;max-width:52ch;margin:0}
+.cta .btns{display:flex;gap:12px;flex-wrap:wrap;position:relative;z-index:1}
+.btn-light{background:#fff;color:var(--ink)}
+.btn-line{border:1.5px solid rgba(255,255,255,.4);color:#fff}
+.btn-line:hover{background:rgba(255,255,255,.12)}
+
+/* ---------- footer ---------- */
+footer{background:#0b1730;color:#b9c5db;padding:48px 0 22px;margin-top:20px}
+.foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:30px}
+.foot-brand .brand .txt strong{color:#fff}
+.foot-brand .brand .txt span{color:#7f8ead}
+.foot-brand p{font-size:13.2px;color:#8b9ab8;margin:16px 0 0;max-width:36ch}
+.foot-col h4{color:#fff;font-size:14px;margin-bottom:12px;letter-spacing:.5px}
+.foot-col ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.foot-col a{font-size:13.2px;color:#9aa9c6}
+.foot-col a:hover{color:#fff}
+.foot-bottom{border-top:1px solid #1e2c4a;margin-top:32px;padding-top:18px;display:flex;flex-wrap:wrap;gap:10px 20px;justify-content:space-between;font-size:12.5px;color:#7f8ead}
+
+/* ---------- modal & toast ---------- */
+.modal-mask{position:fixed;inset:0;background:rgba(11,23,48,.55);backdrop-filter:blur(3px);z-index:200;display:none;align-items:center;justify-content:center;padding:20px}
+.modal-mask.show{display:flex}
+.modal{background:#fff;border-radius:18px;max-width:520px;width:100%;padding:26px 26px 22px;box-shadow:0 30px 80px rgba(0,0,0,.4);animation:pop .22s ease}
+@keyframes pop{from{transform:translateY(12px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.modal h3{font-size:19px;margin-bottom:6px}
+.modal .sub{font-size:13px;color:var(--muted);margin-bottom:16px}
+.modal textarea,.modal input,.modal select{width:100%;border:1.5px solid var(--line);border-radius:11px;padding:10px 12px;font-size:14px;font-family:inherit;outline:none;margin-bottom:12px;background:var(--paper)}
+.modal textarea:focus,.modal input:focus,.modal select:focus{border-color:var(--accent);background:#fff}
+.modal .row{display:flex;gap:12px;justify-content:flex-end}
+.toast{position:fixed;left:50%;bottom:30px;transform:translate(-50%,20px);background:var(--ink);color:#fff;font-size:14px;padding:11px 20px;border-radius:11px;box-shadow:0 14px 40px rgba(0,0,0,.3);opacity:0;pointer-events:none;transition:.25s;z-index:300;max-width:90vw}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{position:fixed;right:24px;bottom:26px;width:46px;height:46px;border-radius:13px;background:#fff;border:1px solid var(--line);box-shadow:var(--shadow);display:grid;place-items:center;z-index:70;opacity:0;pointer-events:none;transition:.22s;color:var(--ink)}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--accent);color:#fff;border-color:var(--accent)}
+
+@media(max-width:980px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .hero-visual .badge{left:12px}
+  .specials{grid-template-columns:1fr}
+  .vid.feature{grid-template-columns:1fr}
+  .vid.feature .feat-img{aspect-ratio:16/9;order:-1}
+  .foot-grid{grid-template-columns:1fr 1fr}
+  .partners{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cta{grid-template-columns:1fr;padding:30px 24px}
+}
+@media(max-width:820px){
+  .nav{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:10px 16px 16px;border-bottom:1px solid var(--line);box-shadow:var(--shadow);display:none}
+  .nav.open{display:flex}
+  .nav a{padding:12px 10px;border-bottom:1px solid #f0f3f9}
+  .head-inner{position:relative}
+  .nav-toggle{display:flex}
+  .search{width:100%;max-width:200px}
+  .creators,.reviews,.faq,.two-col{grid-template-columns:1fr}
+  .head-tools .btn-primary{display:none}
+  .vid{grid-template-columns:1fr}
+  .vid-actions{flex-direction:row;align-items:center;min-width:0}
+  .hero-stats{grid-template-columns:1fr 1fr 1fr}
+  .announce .wrap{min-height:36px}
+  .announce .tick{font-size:12.5px}
+  html{scroll-padding-top:120px}
+}
+@media(max-width:520px){
+  .search{max-width:150px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .foot-grid{grid-template-columns:1fr}
+  .partners{grid-template-columns:1fr}
+  .stat-strip{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<div class="stick-stack">
+  <div class="announce" role="region" aria-label="最新公告">
+    <div class="wrap">
+      <span class="tag">官方发布</span>
+      <div class="tick" aria-live="off">
+        <ul>
+          <li>「郭钟爱宝挑战外国男人」第三季第 1 集 <b>今日 20:00 首播</b>，同步上线 4K 高清版本</li>
+          <li>挑战征集赛 <b>报名开启</b>：上传你的挑战创意脚本，赢取官方首页推荐位</li>
+          <li>新增「幕后花絮」栏目，<b>12 组</b>创作者拍摄手记已更新</li>
+          <li>社区投票「年度最想看见的挑战场景」<b>投票中</b>，结果将在下月公布</li>
+        </ul>
+      </div>
+      <a class="more" href="#feed">查看全部</a>
+    </div>
+  </div>
+
+  <header class="site-head">
+    <div class="wrap head-inner">
+      <a class="brand" href="#top" aria-label="郭钟爱宝挑战外国男人官方网站首页">
+        <span class="mark">郭钟</span>
+        <span class="txt"><strong>郭钟爱宝挑战外国男人</strong><span>CHALLENGE ORIGINAL VIDEO</span></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="主导航">
+        <a href="#feed">挑战视频</a>
+        <a href="#specials">专题企划</a>
+        <a href="#creators">创作者</a>
+        <a href="#analysis">关键词解析</a>
+        <a href="#reviews">用户口碑</a>
+        <a href="#faq">帮助</a>
+      </nav>
+      <div class="head-tools">
+        <div class="search" role="search">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          <label class="sr-only" for="q">搜索挑战视频</label>
+          <input id="q" type="search" placeholder="搜索挑战视频 / 创作者" autocomplete="off">
+          <div class="search-tip" id="searchTip"></div>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="nav"><span></span></button>
+        <button class="btn btn-primary" data-open="submit">我要投稿</button>
+      </div>
+    </div>
+  </header>
+</div>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero wrap" aria-labelledby="heroTitle">
+    <div class="hero-grid">
+      <div>
+        <span class="eyebrow"><i></i>官方网站 · ORIGINAL CHALLENGE</span>
+        <h1 id="heroTitle">郭钟爱宝挑战外国男人<em>原创挑战纪实</em></h1>
+        <p class="lead">作为深耕极限挑战赛道的原创视频品牌，郭钟爱宝挑战外国男人官网以专业拍摄与真实记录，为创作者与观众搭建高品质内容生态。我们相信每一次跨国对话式的挑战，都是一次关于勇气、尊重与成长的真实表达。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#feed">观看本期挑战</a>
+          <a class="btn btn-ghost" href="#specials">浏览专题企划</a>
+        </div>
+        <div class="hero-stats">
+          <div class="st"><b>1,280<small>+</small></b><span>原创挑战视频</span></div>
+          <div class="st"><b>96<small>万</small></b><span>社区创作者关注</span></div>
+          <div class="st"><b>4.8<small>/5</small></b><span>用户口碑评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='800' height='680' viewBox='0 0 800 680'%3E%3Cdefs%3E%3ClinearGradient id='g1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f1f3d'/%3E%3Cstop offset='0.55' stop-color='%231c3059'/%3E%3Cstop offset='1' stop-color='%232f4d86'/%3E%3C/linearGradient%3E%3CradialGradient id='g2' cx='0.78' cy='0.24' r='0.5'%3E%3Cstop offset='0' stop-color='%23ff5a3c' stop-opacity='0.85'/%3E%3Cstop offset='1' stop-color='%23ff5a3c' stop-opacity='0'/%3E%3C/radialGradient%3E%3C/defs%3E%3Crect width='800' height='680' fill='url(%23g1)'/%3E%3Crect width='800' height='680' fill='url(%23g2)'/%3E%3Cg opacity='0.22' stroke='%23ffffff' stroke-width='1.4'%3E%3Cpath d='M0 540h800M0 470h800M0 400h800M0 330h800'/%3E%3Cpath d='M120 80v560M240 80v560M360 80v560M480 80v560M600 80v560M720 80v560'/%3E%3C/g%3E%3Cg%3E%3Ccircle cx='330' cy='320' r='96' fill='%23ffd166' opacity='0.92'/%3E%3Ccircle cx='330' cy='320' r='64' fill='%230f1f3d'/%3E%3Cpath d='M285 320a45 45 0 0 1 90 0' fill='none' stroke='%23ffd166' stroke-width='9' stroke-linecap='round'/%3E%3Ccircle cx='330' cy='320' r='17' fill='%23ff5a3c'/%3E%3C/g%3E%3Cg transform='translate(470 190)'%3E%3Crect x='0' y='0' width='200' height='262' rx='20' fill='%23ffffff' opacity='0.96'/%3E%3Crect x='18' y='22' width='164' height='112' rx='12' fill='%23eef2f9'/%3E%3Cpath d='M76 62l44 16-44 16z' fill='%23ff5a3c'/%3E%3Crect x='18' y='150' width='118' height='11' rx='5.5' fill='%230f1f3d' opacity='0.85'/%3E%3Crect x='18' y='172' width='150' height='9' rx='4.5' fill='%235d6b85' opacity='0.5'/%3E%3Crect x='18' y='194' width='88' height='9' rx='4.5' fill='%235d6b85' opacity='0.4'/%3E%3Crect x='18' y='222' width='74' height='22' rx='11' fill='%23ff5a3c'/%3E%3C/g%3E%3Cg stroke='%23ffb703' stroke-width='5' stroke-linecap='round' opacity='0.9'%3E%3Cpath d='M108 176l12 12 12-12'/%3E%3Cpath d='M132 188v26'/%3E%3C/g%3E%3Ctext x='70' y='600' font-family='sans-serif' font-size='30' font-weight='700' fill='%23ffffff'%3E%E9%83%AD%E9%92%9F%E7%88%B1%E5%AE%9D%3C/text%3E%3Ctext x='70' y='636' font-family='sans-serif' font-size='17' fill='%23ffd166' letter-spacing='4'%3ECHALLENGE ORIGINAL%3C/text%3E%3C/svg%3E"
+               width="800" height="680" alt="郭钟爱宝挑战外国男人首播主视觉，挑战者剪影与播放卡设计" loading="eager">
+        </div>
+        <div class="badge">
+          <span class="dot">▶</span>
+          <div><b>3</b><span>季原创挑战<br>高清纪实</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VIDEO FEED -->
+  <section id="feed" class="wrap" aria-labelledby="feedTitle">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Challenge Videos</span>
+        <h2 id="feedTitle">挑战视频 · 本期精选</h2>
+        <p>郭钟爱宝挑战外国男人官网每周更新的原创挑战内容，从场景设置到赛后复盘全部真实呈现。文字摘要优先，重点视频配缩略图，方便快速浏览。</p>
+      </div>
+      <a class="link-more" href="#specials">查看专题合集</a>
+    </div>
+
+    <div class="vids">
+      <article class="vid feature">
+        <div class="feat-text">
+          <div class="tags"><span class="tag hot">本期主推</span><span class="tag">跨国挑战</span><span class="tag">极限体能</span></div>
+          <h3>郭钟爱宝挑战外国男人 第三季第 1 集：码头负重接力赛</h3>
+          <p class="sum">在港口旧码头设置的三轮负重接力，郭钟爱宝对阵来自冰岛的挑战者。完整记录了赛前热身、策略沟通与最后 200 米的翻盘过程，赛后双方在镜头前聊了聊对“挑战”这件事各自的理解。</p>
+          <div class="meta">
+            <span class="who">郭钟爱宝工作室</span>
+            <span>时长 24:18</span>
+            <span>播放 32.6 万</span>
+            <span>收藏 1.9 万</span>
+          </div>
+        </div>
+        <div class="feat-img">
+          <div style="position:relative;height:100%">
+            <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='640' height='440' viewBox='0 0 640 440'%3E%3Cdefs%3E%3ClinearGradient id='w1' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23ff8a65'/%3E%3Cstop offset='1' stop-color='%23ff5a3c'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='640' height='440' fill='%23ffe6e0'/%3E%3Crect y='250' width='640' height='190' fill='url(%23w1)'/%3E%3Cg fill='%230f1f3d' opacity='0.9'%3E%3Crect x='80' y='300' width='14' height='60' rx='7'/%3E%3Ccircle cx='87' cy='286' r='13'/%3E%3Crect x='115' y='305' width='14' height='55' rx='7'/%3E%3Ccircle cx='122' cy='292' r='13'/%3E%3Crect x='150' y='298' width='14' height='62' rx='7'/%3E%3Ccircle cx='157' cy='284' r='13'/%3E%3C/g%3E%3Cg fill='%23ffffff' opacity='0.95'%3E%3Crect x='380' y='286' width='14' height='64' rx='7'/%3E%3Ccircle cx='387' cy='270' r='14'/%3E%3Crect x='416' y='292' width='14' height='58' rx='7'/%3E%3Ccircle cx='423' cy='277' r='14'/%3E%3Crect x='452' y='284' width='14' height='66' rx='7'/%3E%3Ccircle cx='459' cy='268' r='14'/%3E%3C/g%3E%3Crect x='0' y='236' width='640' height='18' fill='%230f1f3d'/%3E%3Cg stroke='%23ffd166' stroke-width='5' stroke-linecap='round'%3E%3Cpath d='M290 120h60M320 90v60'/%3E%3C/g%3E%3Ctext x='40' y='60' font-family='sans-serif' font-size='22' font-weight='700' fill='%23c63a20'%3E%E6%B8%AF%E5%8F%A3%E8%B4%9F%E9%87%8D%E6%8E%A5%E5%8A%9B%3C/text%3E%3C/svg%3E"
+                 width="640" height="440" alt="郭钟爱宝挑战外国男人码头负重接力赛缩略图，两队选手在码头起跑" loading="lazy">
+            <span class="play-chip">▶ 4K 高清</span>
+          </div>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div>
+          <div class="tags"><span class="tag">幕后花絮</span><span class="tag">创作幕后</span></div>
+          <h3>赛前 48 小时：挑战规则怎么定，安全怎么保</h3>
+          <p class="sum">制片组公开了一次完整的安全预案会，从心率监测到医疗待命，把“看起来热血”的挑战拆解成一份可执行的流程表。</p>
+          <div class="meta"><span class="who">阿岚（导演）</span><span>时长 12:04</span><span>播放 11.2 万</span></div>
+        </div>
+        <div class="vid-actions">
+          <button class="act js-like" aria-pressed="false">👍 <b>8,164</b></button>
+          <button class="act js-fav" aria-pressed="false">♡ 收藏</button>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div>
+          <div class="tags"><span class="tag">人物访谈</span><span class="tag">跨文化</span></div>
+          <h3>赛后对谈：来自冰岛的挑战者说他最怕的是节奏</h3>
+          <p class="sum">一场比赛之外的聊天，聊饮食差异、训练习惯和为什么愿意坐上飞机来参加一场没有奖金的挑战。</p>
+          <div class="meta"><span class="who">老K（主持）</span><span>时长 18:32</span><span>播放 9.7 万</span></div>
+        </div>
+        <div class="vid-actions">
+          <button class="act js-like" aria-pressed="false">👍 <b>6,912</b></button>
+          <button class="act js-fav" aria-pressed="false">♡ 收藏</button>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div>
+          <div class="tags"><span class="tag">干货教程</span><span class="tag">体能训练</span></div>
+          <h3>负重接力的三个换棒细节，普通人也能练</h3>
+          <p class="sum">把节目里的动作拆成基础训练，从握把角度到步频衔接，附一组可以在家完成的 15 分钟练习。</p>
+          <div class="meta"><span class="who">苏禾（体能教练）</span><span>时长 09:46</span><span>播放 14.5 万</span></div>
+        </div>
+        <div class="vid-actions">
+          <button class="act js-like" aria-pressed="false">👍 <b>9,340</b></button>
+          <button class="act js-fav" aria-pressed="false">♡ 收藏</button>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div>
+          <div class="tags"><span class="tag">城市探索</span><span class="tag">在地文化</span></div>
+          <h3>从码头到老街：外围取景地一日漫游记录</h3>
+          <p class="sum">镜头之外的取景路线公开，菜市场早餐、修船铺手艺人和黄昏时分的旧仓库，是这次挑战的另一种背景。</p>
+          <div class="meta"><span class="who">小满（摄影师）</span><span>时长 15:20</span><span>播放 7.3 万</span></div>
+        </div>
+        <div class="vid-actions">
+          <button class="act js-like" aria-pressed="false">👍 <b>5,228</b></button>
+          <button class="act js-fav" aria-pressed="false">♡ 收藏</button>
+        </div>
+      </article>
+
+      <article class="vid">
+        <div>
+          <div class="tags"><span class="tag">社区活动</span><span class="tag">挑战征集</span></div>
+          <h3>投稿精选：三位观众自己设计的挑战场景</h3>
+          <p class="sum">从社区征集里挑选出的三个方案，分别考验耐力、默契与空间判断，评论区已经出现延长赛呼声。</p>
+          <div class="meta"><span class="who">内容运营组</span><span>时长 07:58</span><span>播放 6.1 万</span></div>
+        </div>
+        <div class="vid-actions">
+          <button class="act js-like" aria-pressed="false">👍 <b>4,103</b></button>
+          <button class="act js-fav" aria-pressed="false">♡ 收藏</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- SPECIALS -->
+  <section id="specials" class="wrap" aria-labelledby="spTitle">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Specials</span>
+        <h2 id="spTitle">专题企划 · 挑战的另一种打开方式</h2>
+        <p>围绕郭钟爱宝挑战外国男人这一原创 IP，我们持续运营多元专题，把一次对决延展成可持续讨论的社区话题。</p>
+      </div>
+    </div>
+    <div class="specials">
+      <article class="sp sp-main">
+        <div class="cover">
+          <img src="data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='720' height='405' viewBox='0 0 720 405'%3E%3Cdefs%3E%3ClinearGradient id='s1' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%230f1f3d'/%3E%3Cstop offset='1' stop-color='%230f9b8e'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='720' height='405' fill='url(%23s1)'/%3E%3Cg opacity='0.5' stroke='%23ffffff' stroke-width='1.2' fill='none'%3E%3Ccircle cx='180' cy='200' r='110'/%3E%3Ccircle cx='180' cy='200' r='80'/%3E%3Ccircle cx='180' cy='200' r='50'/%3E%3C/g%3E%3Cg%3E%3Crect x='400' y='120' width='240' height='150' rx='14' fill='%23ffffff' opacity='0.95'/%3E%3Crect x='420' y='142' width='200' height='80' rx='8' fill='%23eef2f9'/%3E%3Ccircle cx='470' cy='182' r='20' fill='%23ff5a3c'/%3E%3Cpath d='M464 172l18 10-18 10z' fill='%23ffffff'/%3E%3Crect x='500' y='170' width='94' height='8' rx='4' fill='%230f1f3d' opacity='0.7'/%3E%3Crect x='500' y='188' width='64' height='8' rx='4' fill='%235d6b85' opacity='0.5'/%3E%3Crect x='420' y='236' width='90' height='18' rx='9' fill='%230f9b8e'/%3E%3C/g%3E%3Ctext x='46' y='72' font-family='sans-serif' font-size='26' font-weight='700' fill='%23ffffff'%3E%E8%B7%A8%E5%9B%BD%E5%AF%B9%E8%AF%9D%E8%AE%A1%E5%88%92%3C/text%3E%3Ctext x='46' y='104' font-family='sans-serif' font-size='14' fill='%23a8e6df' letter-spacing='3'%3ECROSS-BORDER TALKS%3C/text%3E%3C/svg%3E"
+               width="720" height="405" alt="跨国对话计划专题封面，环形跑道与对话窗口图形组合" loading="lazy">
+        </div>
+        <div class="body">
+          <span class="sp-status live">连载中 · 已更新 6 期</span>
+          <h3>「跨国对话计划」：挑战背后的文化观察</h3>
+          <p>不只记录输赢。我们邀请不同国家的挑战者坐下来聊天，聊训练方式、饮食差异，也聊各自对“被看见”的渴望。每期配一篇长文手记与一组未公开的现场照片。</p>
+        </div>
+      </article>
+
+      <div class="sp-list">
+        <article class="sp-item">
+          <h3>「安全第一」幕后企划</h3>
+          <p>把专业保障做成可看的内容，公开医疗、保险与应急预案。</p>
+          <ul>
+            <li>安全预案会全程记录 · 已上线</li>
+            <li>挑战者体测数据解读 · 已上线</li>
+            <li>场地勘察与器材清单 · 更新中</li>
+          </ul>
+        </article>
+        <article class="sp-item">
+          <h3>「 cidade 视角」城市探索线</h3>
+          <p>跟随摄制组脚步，记录挑战发生地的日常生活切片。</p>
+          <ul>
+            <li>码头清晨的市场早餐 · 已上线</li>
+            <li>修船铺老师傅的手艺 · 已上线</li>
+            <li>黄昏旧仓库的光影 · 更新中</li>
+          </ul>
+        </article>
+        <article class="sp-item">
+          <h3>社区共创挑战赛</h3>
+          <p>由观众投稿决定下一期挑战场景，官方评审与社区投票各占一半。</p>
+          <ul>
+            <li>第一轮投稿已截止 · 收到 412 份</li>
+            <li>入围方案公示 · 进行中</li>
+            <li>最终场景拍摄 · 筹备中</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ANALYSIS -->
+  <section id="analysis" aria-labelledby="anTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Deep Dive</span>
+          <h2 id="anTitle">关键词解析：郭钟爱宝挑战外国男人到底是什么</h2>
+          <p>很多新观众第一次看到这个名字会以为是玩梗，其实它是一档持续运营三季的原创挑战纪实系列。下面从四个角度把它说清楚。</p>
+        </div>
+      </div>
+      <div class="two-col">
+        <div class="panel">
+          <h3>一、名字的结构：一个工作室代称，加一个行动描述</h3>
+          <p>「郭钟爱宝」是主创团队在频道早期使用的组合署名，后来逐渐固化成品牌名；「挑战外国男人」则是对内容形态的直白描述——不是对抗性的挑衅，而是一场有明确规则、有安全保障、有赛后复盘的公开切磋。把这两个部分连起来看，你就会明白为什么我们的视频里既有对抗的张力，也有大量坐下来聊天的段落：我们真正想拍的，是不同背景的人在同一套规则下如何彼此理解。</p>
+          <p>这也是本页标题采用完整关键词的原因。在视频品牌官网的语境里，一个长名字本身就是一种说明书。它告诉新观众这里大概率能看到什么，也告诉老观众我们不会偏离赛道。</p>
+          <h3>二、内容的三条线：比赛、人、和地方</h3>
+          <p>第一条线是比赛本身。码头负重接力、器械平衡、耐力循环，每一期都会把规则写在开头，把安全预案放在花絮里，让观众看得懂也看得放心。第二条线是人。挑战者从哪里来、平时怎么训练、输了以后在想什么，这些内容往往比比赛本身传播得更好，也更能沉淀社区里的讨论。第三条线是地方。取景地的菜市场、修船铺、旧仓库，构成挑战的另一层叙事，让视频不只是竞技切片，而是一段可以被行走的地方记忆。</p>
+          <p>这三条线在排期上是交错的：正片上线后跟一条幕后，再跟一条访谈，最后用城市漫游收尾。这样的节奏让内容生态保持呼吸感，也让创作者有时间把细节做扎实。</p>
+        </div>
+        <div class="panel">
+          <h3>三、为什么坚持“不注水”的拍摄标准</h3>
+          <p>挑战类内容最容易走的捷径是剪碎、加音效、制造假冲突。我们在内部有一条硬规定：关键节点必须保留完整过程，哪怕是选手喘着气调整护具的那三十秒。原因很简单，真实感是这类内容唯一无法被复制的资产。观众能分辨出什么是设计的紧张，什么是真的累。</p>
+          <p>与此配套的是技术标准。所有正片提供高清版本，重要场次同步 4K；机位固定加移动双组，赛后访谈使用独立收音。我们不追求花哨运镜，但要求每一帧都能看清动作与表情。这些看起来很“重”的做法，正是这个品牌能持续运营三季、口碑稳定在 4.8 分附近的原因。</p>
+          <h3>四、社区如何参与：从看客到共创者</h3>
+          <p>郭钟爱宝挑战外国男人不只是一档节目，也是一个开放的创作者社区。观众可以投稿挑战创意、报名参加线下观赛、在评论区对规则提出修改建议。我们每季度会公开一次采纳清单，说明哪些建议被用进了拍摄。这种机制让内容生态保持活力，也让“用户至上”不只是一句口号，而是可以被追溯的流程。</p>
+          <p>如果你刚接触这个品牌，建议从第三季第 1 集看起，再倒回去看幕后；如果你想参与，投稿入口常年开放，我们更看重方案的可行性与安全性，而不是标题有多炸裂。</p>
+        </div>
+      </div>
+      <div class="stat-strip">
+        <div class="ss"><b>3 季</b><span>持续运营的原创挑战系列</span></div>
+        <div class="ss"><b>68 位</b><span>参与过挑战的中外选手</span></div>
+        <div class="ss"><b>4.8 / 5</b><span>社区用户口碑综合评分</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CREATORS -->
+  <section id="creators" class="wrap" aria-labelledby="crTitle">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Creators</span>
+        <h2 id="crTitle">创作者矩阵 · 让专业的人站在镜头后</h2>
+        <p>郭钟爱宝挑战外国男人的每一期内容，都由一支稳定的创作者团队支撑。点击名字可查看他们的创作档案。</p>
+      </div>
+    </div>
+    <div class="creators">
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#ff5a3c,#ffb703)">郭</div>
+        <div class="info">
+          <h3>郭钟爱宝 <span class="role">主创 / 挑战者</span></h3>
+          <div class="nums">作品 214 · 粉丝 38.6 万</div>
+          <p class="bio">系列发起人，负责挑战设计与现场执行。早年做过码头装卸与业余拳击训练，习惯把规则讲清楚再上场。镜头前话不多，赛后复盘却常常一聊就是一小时，是很多观众认识这个品牌的第一张脸。</p>
+          <button class="more js-author" data-name="郭钟爱宝" data-field="挑战设计 · 现场执行">查看创作档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#0f9b8e,#0f1f3d)">岚</div>
+        <div class="info">
+          <h3>阿岚 <span class="role">导演</span></h3>
+          <div class="nums">作品 96 · 粉丝 12.4 万</div>
+          <p class="bio">纪录片出身，擅长在高压现场捕捉人物细微表情。她坚持保留选手调整呼吸的完整段落，认为那才是挑战类内容最珍贵的部分。负责每期的分镜、机位调度与后期结构，也是安全预案会的主持人。</p>
+          <button class="more js-author" data-name="阿岚" data-field="纪实导演 · 现场调度">查看创作档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#2f4d86,#0f9b8e)">K</div>
+        <div class="info">
+          <h3>老K <span class="role">访谈主持</span></h3>
+          <div class="nums">作品 73 · 粉丝 9.8 万</div>
+          <p class="bio">做过十年体育记者，提问不急不缓，擅长把尖锐问题问得让人愿意回答。赛后对谈几乎都由他主持，能在十分钟内让异国选手放松下来，聊出训练之外的生活细节。</p>
+          <button class="more js-author" data-name="老K" data-field="人物访谈 · 跨文化沟通">查看创作档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#ffb703,#ff5a3c)">禾</div>
+        <div class="info">
+          <h3>苏禾 <span class="role">体能教练</span></h3>
+          <div class="nums">作品 51 · 粉丝 7.2 万</div>
+          <p class="bio">负责挑战者赛前体测与训练指导，把节目里的高强度动作拆解成普通人可练的版本。她的教程视频节奏清楚、不喊口号，是站内收藏率最高的一类内容。</p>
+          <button class="more js-author" data-name="苏禾" data-field="体能训练 · 动作拆解">查看创作档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#8a5cf6,#2f4d86)">满</div>
+        <div class="info">
+          <h3>小满 <span class="role">摄影</span></h3>
+          <div class="nums">作品 88 · 粉丝 6.5 万</div>
+          <p class="bio">专注城市与人物影像，负责取景地勘察与城市漫游线拍摄。她的镜头偏爱清晨和黄昏，总能在一个不起眼的巷口等到最好的光。城市探索系列的手记文字也由她执笔。</p>
+          <button class="more js-author" data-name="小满" data-field="城市影像 · 取景记录">查看创作档案 →</button>
+        </div>
+      </article>
+      <article class="creator">
+        <div class="ava" style="background:linear-gradient(135deg,#0f1f3d,#5d6b85)">运</div>
+        <div class="info">
+          <h3>运营小周 <span class="role">社区运营</span></h3>
+          <div class="nums">作品 39 · 粉丝 4.1 万</div>
+          <p class="bio">负责投稿征集、评论互动与用户反馈整理。每季度的采纳清单出自她手，擅长把零散建议归纳成可执行的改进项，是创作者与观众之间那条稳定的连接线。</p>
+          <button class="more js-author" data-name="运营小周" data-field="社区运营 · 投稿评审">查看创作档案 →</button>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews" aria-labelledby="rvTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <div>
+          <span class="kicker">Community Voice</span>
+          <h2 id="rvTitle">用户口碑 · 社区里真实的声音</h2>
+          <p>这些评价来自站内评论区与线下观赛反馈，我们保留原始语气，不做修饰。</p>
+        </div>
+      </div>
+      <div class="score-summary">
+        <div class="big">4.8</div>
+        <div class="bars">
+          <div class="bar"><span>内容真实</span><i><em style="width:96%"></em></i><span>96%</span></div>
+          <div class="bar"><span>拍摄质量</span><i><em style="width:93%"></em></i><span>93%</span></div>
+          <div class="bar"><span>安全专业</span><i><em style="width:95%"></em></i><span>95%</span></div>
+        </div>
+      </div>
+      <div class="reviews">
+        <article class="rev"><span class="rq">”</span><p class="quote">看完第三季第一集，最打动我的不是谁赢，是最后两个人瘫在码头上一起笑的那段。这种真实感在现在的挑战视频里太少了。</p><div class="who"><span class="mini" style="background:#ff5a3c">林</span>林一 · 追更三季的老观众</div></article>
+        <article class="rev"><span class="rq">”</span><p class="quote">安全预案那期我反复看了两遍，作为一个做过活动执行的人，能看出他们是真按流程在走，不是摆拍。</p><div class="who"><span class="mini" style="background:#0f9b8e">周</span>周工 · 活动执行</div></article>
+        <article class="rev"><span class="rq">”</span><p class="quote">苏禾的换棒教程救了我，周末和朋友试了一下，虽然慢但真的能跑起来。希望多出这种能落地的干货。</p><div class="who"><span class="mini" style="background:#ffb703">陈</span>陈默 · 健身爱好者</div></article>
+        <article class="rev"><span class="rq">”</span><p class="quote">城市漫游那条线有点意外之喜，本来只想看比赛，结果被菜市场早餐馋到了，已经去打卡。</p><div class="who"><span class="mini" style="background:#2f4d86">何</span>何同学 · 本地观众</div></article>
+        <article class="rev"><span class="rq">”</span><p class="quote">唯一想提的建议是访谈可以再长一点，老K的提问很舒服，二十四分钟不太够看。</p><div class="who"><span class="mini" style="background:#8a5cf6">Z</span>Zoe · 播客听众</div></article>
+        <article class="rev"><span class="rq">”</span><p class="quote">投稿了两次终于入围，运营小周回复得很认真，还给了修改意见，这种被当回事的感觉挺好。</p><div class="who"><span class="mini" style="background:#0f1f3d">吴</span>吴岸 · 投稿观众</div></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- UPDATES + PARTNERS -->
+  <section id="updates" class="wrap" aria-labelledby="upTitle">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Newsroom</span>
+        <h2 id="upTitle">企业动态 · 官方发布与更新日志</h2>
+        <p>郭钟爱宝挑战外国男人官网的排期、合作与社区活动，都在这里同步。</p>
+      </div>
+    </div>
+    <div class="two-col">
+      <div class="timeline">
+        <div class="tl"><time datetime="2026-11-28">2026-11-28</time><h3>第三季第 1 集定档</h3><p>正片与 4K 高清版本同步上线，幕后花絮次日更新，访谈于周末放出。</p></div>
+        <div class="tl"><time datetime="2026-11-20">2026-11-20</time><h3>挑战征集赛报名开启</h3><p>面向全体社区用户征集下一期挑战方案，评审由官方团队与社区投票共同组成。</p></div>
+        <div class="tl"><time datetime="2026-11-12">2026-11-12</time><h3>「跨国对话计划」更新第 6 期</h3><p>本期访谈对象为冰岛挑战者，配发长文手记与一组未公开现场照片。</p></div>
+        <div class="tl"><time datetime="2026-11-03">2026-11-03</time><h3>社区公约 2.0 发布</h3><p>明确评论礼仪与举报流程，新增创作者与观众的双方责任说明。</p></div>
+      </div>
+      <div class="partners">
+        <div class="partner"><span class="dot" style="background:#ff5a3c">城</span><b>城市码头文化中心</b><span>场地与在地文化合作</span></div>
+        <div class="partner"><span class="dot" style="background:#0f9b8e">体</span><b>恒动体能实验室</b><span>体测与训练支持</span></div>
+        <div class="partner"><span class="dot" style="background:#2f4d86">影</span><b>拾光影像器材</b><span>拍摄设备合作</span></div>
+        <div class="partner"><span class="dot" style="background:#ffb703">安</span><b>安行急救保障</b><span>现场医疗保障</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="wrap" aria-labelledby="faqTitle">
+    <div class="sec-head">
+      <div>
+        <span class="kicker">Help Center</span>
+        <h2 id="faqTitle">常见问题 · 关于郭钟爱宝挑战外国男人</h2>
+        <p>收集了社区里问得最多的几件事，答案由官方团队维护。</p>
+      </div>
+    </div>
+    <div class="faq">
+      <details name="faq"><summary>这个系列是真实挑战还是剧本演出？</summary><p>所有挑战都有明确规则与现场裁判，关键节点保留完整过程。人物反应与访谈内容不做脚本预设，我们只设计场景，不设计台词。</p></details>
+      <details name="faq"><summary>挑战者的安全如何保障？</summary><p>每期拍摄前进行体测与风险评估，现场配置急救人员与医疗待命车辆，并为参与者购买专项保险。安全预案会以幕后内容形式公开。</p></details>
+      <details name="faq"><summary>我想投稿挑战创意，有什么要求？</summary><p>方案需包含规则说明、器材清单、安全措施与拍摄可行性判断。我们不接受危险动作与未经同意的对抗设计，评审周期约为三周。</p></details>
+      <details name="faq"><summary>高清版本和普通版本有什么区别？</summary><p>高清版本提供更高码率与更完整的画面细节，4K 版本针对重要场次开放。两者内容一致，仅在画质与加载体积上有区别。</p></details>
+      <details name="faq"><summary>可以在评论区讨论比赛判罚吗？</summary><p>欢迎理性讨论。请遵守社区公约，针对规则与画面而非个人，恶意攻击会被折叠处理，严重者限制发言。</p></details>
+      <details name="faq"><summary>线下观赛如何报名？</summary><p>每期开拍前会开放少量观赛名额，通过官方活动页报名，按报名顺序与场地容量筛选，入选者会收到单独通知。</p></details>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="wrap" aria-labelledby="ctaTitle">
+    <div class="cta">
+      <div>
+        <h2 id="ctaTitle">你的挑战方案，可能就是下一期的主角</h2>
+        <p>郭钟爱宝挑战外国男人官网长期开放投稿与报名通道。无论是创意脚本、训练心得还是城市取景建议，我们都愿意认真读完。</p>
+      </div>
+      <div class="btns">
+        <button class="btn btn-primary" data-open="submit">提交挑战方案</button>
+        <button class="btn btn-line" data-open="contact">联系我们</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <div class="brand">
+          <span class="mark">郭钟</span>
+          <span class="txt"><strong>郭钟爱宝挑战外国男人</strong><span>CHALLENGE ORIGINAL VIDEO</span></span>
+        </div>
+        <p>郭钟爱宝挑战外国男人官方网站 | 版权所有 | 持续运营中。我们专注原创高清挑战纪实内容，与创作者一起构建值得信赖的内容生态。</p>
+      </div>
+      <div class="foot-col">
+        <h4>内容</h4>
+        <ul>
+          <li><a href="#feed">挑战视频</a></li>
+          <li><a href="#specials">专题企划</a></li>
+          <li><a href="#creators">创作者矩阵</a></li>
+          <li><a href="#analysis">关键词解析</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>社区</h4>
+        <ul>
+          <li><a href="#reviews">用户口碑</a></li>
+          <li><a href="#updates">企业动态</a></li>
+          <li><a href="#faq">帮助中心</a></li>
+          <li><a href="#" data-open="submit">投稿入口</a></li>
+        </ul>
+      </div>
+      <div class="foot-col">
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#top">品牌介绍</a></li>
+          <li><a href="#" data-open="contact">联系合作</a></li>
+          <li><a href="#" data-open="contact">意见反馈</a></li>
+          <li><a href="#" data-share>分享本站</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 郭钟爱宝挑战外国男人 官方网站 · 原创内容，未经授权禁止转载</span>
+      <span>内容备案：CN-CHL-2026-0001 · 持续运营中</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal" id="modalBox"></div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var nav = document.getElementById('nav');
+  navToggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* ---------- toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- search ---------- */
+  var input = document.getElementById('q');
+  var tip = document.getElementById('searchTip');
+  var pool = [
+    {t:'郭钟爱宝挑战外国男人 第三季第 1 集', tag:'视频'},
+    {t:'码头负重接力赛 赛前 48 小时', tag:'幕后'},
+    {t:'赛后对谈：来自冰岛的挑战者', tag:'访谈'},
+    {t:'负重接力的三个换棒细节', tag:'教程'},
+    {t:'城市漫游：从码头到老街', tag:'专题'},
+    {t:'社区共创挑战赛 投稿指南', tag:'社区'},
+    {t:'阿岚 导演创作档案', tag:'创作者'},
+    {t:'苏禾 体能训练合集', tag:'创作者'}
+  ];
+  function renderTip(kw){
+    var key = (kw||'').trim();
+    if(!key){ tip.classList.remove('show'); tip.innerHTML=''; return; }
+    var hits = pool.filter(function(p){ return p.t.indexOf(key) > -1 || p.tag.indexOf(key) > -1; }).slice(0,5);
+    if(!hits.length){
+      tip.innerHTML = '<div class="empty">暂无匹配结果，试试「挑战」「访谈」或「教程」</div>';
+    }else{
+      tip.innerHTML = hits.map(function(h){
+        return '<div class="hit" data-q="'+h.t.replace(/"/g,'&quot;')+'"><span>'+h.t+'</span><span style="color:#93a0b8;flex:0 0 auto">'+h.tag+'</span></div>';
+      }).join('');
+    }
+    tip.classList.add('show');
+  }
+  input.addEventListener('input', function(){ renderTip(input.value); });
+  input.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){
+      e.preventDefault();
+      var kw = input.value.trim();
+      if(kw){ showToast('已在站内检索「'+kw+'」，结果按相关性排序'); }
+      renderTip(kw);
+    }
+  });
+  tip.addEventListener('click', function(e){
+    var hit = e.target.closest('.hit');
+    if(hit){ input.value = hit.getAttribute('data-q'); renderTip(input.value); showToast('已定位到相关内容'); }
+  });
+  document.addEventListener('click', function(e){
+    if(!e.target.closest('.search')){ tip.classList.remove('show'); }
+  });
+
+  /* ---------- like / fav ---------- */
+  document.querySelectorAll('.js-like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var b = btn.querySelector('b');
+      var n = parseInt(b.textContent.replace(/,/g,''),10);
+      var on = btn.classList.toggle('on-like');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      n = on ? n + 1 : n - 1;
+      b.textContent = n.toLocaleString('en-US');
+      showToast(on ? '已点赞，感谢支持原创内容' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.js-fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on-fav');
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      btn.innerHTML = on ? '♥ 已收藏' : '♡ 收藏';
+      showToast(on ? '已加入收藏，可在个人中心查看' : '已取消收藏');
+    });
+  });
+
+  /* ---------- modal ---------- */
+  var mask = document.getElementById('modalMask');
+  var box = document.getElementById('modalBox');
+  function openModal(html){
+    box.innerHTML = html;
+    mask.classList.add('show');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal(){
+    mask.classList.remove('show');
+    document.body.style.overflow = '';
+  }
+  mask.addEventListener('click', function(e){
+    if(e.target === mask) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  box.addEventListener('click', function(e){
+    if(e.target.closest('[data-close]')) closeModal();
+    if(e.target.closest('[data-submit]')){
+      closeModal();
+      showToast('提交成功，运营团队将在 3 个工作日内回复');
+    }
+  });
+
+  document.addEventListener('click', function(e){
+    var btn = e.target.closest('[data-open]');
+    if(btn){
+      e.preventDefault();
+      var type = btn.getAttribute('data-open');
+      if(type === 'submit'){
+        openModal(
+          '<h3 id="modalTitle">提交挑战方案 / 投稿</h3>'+
+          '<p class="sub">请简要说明你的想法，我们更看重可行性与安全性。</p>'+
+          '<input type="text" placeholder="你的称呼或创作者昵称">'+
+          '<select><option>挑战创意方案</option><option>城市取景建议</option><option>训练干货教程</option><option>合作与商务</option></select>'+
+          '<textarea rows="4" placeholder="描述你的方案：规则、场地、安全措施与拍摄设想"></textarea>'+
+          '<div class="row"><button class="btn btn-ghost" data-close>取消</button><button class="btn btn-primary" data-submit>确认提交</button></div>'
+        );
+      }else{
+        openModal(
+          '<h3 id="modalTitle">联系我们</h3>'+
+          '<p class="sub">商务合作、内容授权与反馈建议，都可以从这里开始。</p>'+
+          '<p style="font-size:14px;color:#1c3059;margin:0 0 8px">官方合作邮箱：<b>hello@guozhong-challenge.example</b></p>'+
+          '<p style="font-size:14px;color:#1c3059;margin:0 0 8px">社区反馈：站内评论区或投稿表单</p>'+
+          '<p style="font-size:13px;color:#5d6b85;margin:0 0 14px">工作时间为工作日 10:00–18:00，我们会在两个工作日内答复。</p>'+
+          '<div class="row"><button class="btn btn-ghost" data-close>关闭</button><button class="btn btn-primary" data-submit>发送反馈</button></div>'
+        );
+      }
+    }
+
+    var au = e.target.closest('.js-author');
+    if(au){
+      var name = au.getAttribute('data-name');
+      var field = au.getAttribute('data-field');
+      openModal(
+        '<h3 id="modalTitle">'+name+'</h3>'+
+        '<p class="sub">'+field+' · 郭钟爱宝挑战外国男人创作者矩阵成员</p>'+
+        '<p style="font-size:14px;color:#1c3059;margin:0 0 10px">长期参与本系列的内容创作，专注把挑战现场的真实细节保留下来。代表作品收录于站内创作者档案，可在视频区按作者筛选查看。</p>'+
+        '<p style="font-size:13px;color:#5d6b85;margin:0 0 14px">如需合作或授权，请通过官方渠道联系我们。</p>'+
+        '<div class="row"><button class="btn btn-ghost" data-close>关闭</button><button class="btn btn-primary" data-submit>关注该作者</button></div>'
+      );
+    }
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 520){ toTop.classList.add('show'); } else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- share ---------- */
+  document.addEventListener('click', function(e){
+    var s = e.target.closest('[data-share]');
+    if(!s) return;
+    e.preventDefault();
+    var shareText = '郭钟爱宝挑战外国男人 · 原创挑战纪实视频品牌官网';
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(shareText).then(function(){
+        showToast('分享文案已复制，可粘贴到微信 / 微博 / QQ');
+      }).catch(function(){
+        showToast('可分享至微信 / 微博 / QQ：' + shareText);
+      });
+    }else{
+      showToast('可分享至微信 / 微博 / QQ：' + shareText);
+    }
+  });
+
+})();
+</script>
+</body>
+</html>
